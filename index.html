@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy Birthday My Love</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background: linear-gradient(135deg,#18001f,#34061f,#001d3d);
+      color:white;
+      min-height:100vh;
+      padding:20px;
+    }
+
+    .container{
+      max-width:1000px;
+      margin:auto;
+      background:rgba(255,255,255,0.1);
+      border-radius:25px;
+      padding:30px;
+      backdrop-filter: blur(10px);
+      box-shadow:0 10px 30px rgba(0,0,0,0.4);
+    }
+
+    h1{
+      text-align:center;
+      color:#ff9ac1;
+      font-size:3rem;
+      margin-bottom:10px;
+    }
+
+    .subtitle{
+      text-align:center;
+      line-height:1.7;
+      color:#ffe6f0;
+      margin-bottom:25px;
+    }
+
+    .heart{
+      text-align:center;
+      font-size:3rem;
+      animation:beat 1s infinite;
+      margin-bottom:20px;
+    }
+
+    @keyframes beat{
+      0%,100%{transform:scale(1);}
+      50%{transform:scale(1.2);}
+    }
+
+    .gallery{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:15px;
+      margin-bottom:30px;
+    }
+
+    .gallery img{
+      width:100%;
+      height:350px;
+      object-fit:cover;
+      border-radius:20px;
+      border:3px solid rgba(255,255,255,0.2);
+    }
+
+    .section{
+      background:rgba(255,255,255,0.1);
+      padding:25px;
+      border-radius:20px;
+      margin-top:25px;
+      line-height:1.8;
+    }
+
+    .section h2{
+      color:#ffb3d1;
+      margin-bottom:15px;
+    }
+
+    .reasons{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:15px;
+      margin-top:20px;
+    }
+
+    .card{
+      background:rgba(255,255,255,0.12);
+      padding:18px;
+      border-radius:18px;
+    }
+
+    button, .btn{
+      background:linear-gradient(135deg,#ff4f8b,#005bbb);
+      color:white;
+      border:none;
+      padding:14px 22px;
+      border-radius:30px;
+      margin-top:20px;
+      cursor:pointer;
+      text-decoration:none;
+      display:inline-block;
+    }
+
+    #surprise{
+      display:none;
+      margin-top:20px;
+      background:rgba(255,255,255,0.12);
+      padding:20px;
+      border-radius:20px;
+    }
+
+    footer{
+      text-align:center;
+      margin-top:30px;
+      color:#ffd6e6;
+    }
+
+    @media(max-width:700px){
+      h1{
+        font-size:2.2rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <h1>Happy Birthday My Love ❤️</h1>
+
+  <p class="subtitle">
+    Even if I am in Mauritius and you are in Rodrigues,
+    my heart is with you today and always.
+  </p>
+
+  <div class="heart">💖</div>
+
+  <div class="gallery">
+    <img src="photo1.jpg">
+    <img src="photo2.jpg">
+    <img src="photo3.jpg">
+  </div>
+
+  <div class="section">
+    <h2>My Favourite Memory With You</h2>
+
+    <p>
+      One of my favourite memories is before I came to Mauritius,
+      when we used to see each other at Mon Plaisir before you went
+      to your School of Art dance session.
+      That memory will always stay special in my heart.
+    </p>
+  </div>
+
+  <div class="section">
+
+    <h2>Why I Love You</h2>
+
+    <div class="reasons">
+
+      <div class="card">
+        Your kindness makes you beautiful inside and out.
+      </div>
+
+      <div class="card">
+        You are always here for me.
+      </div>
+
+      <div class="card">
+        You make me feel safe and loved.
+      </div>
+
+      <div class="card">
+        I admire the patience you show toward me.
+      </div>
+
+      <div class="card">
+        I love how hard you try for both of us.
+      </div>
+
+      <div class="card">
+        You give me the feeling that you would never betray me.
+      </div>
+
+    </div>
+
+  </div>
+
+  <div class="section">
+
+    <h2>A Message From My Heart</h2>
+
+    <p>
+      My love, today is your special day and I wish I could be there
+      beside you to celebrate properly.
+      Even though distance separates us for now,
+      I hope this little website reminds you how important you are to me.
+    </p>
+
+    <br>
+
+    <p>
+      Thank you for your love, your patience, your care,
+      and everything you do for us.
+      I truly appreciate you and I never want you to forget
+      how special you are to me.
+    </p>
+
+    <br>
+
+    <p>
+      Happy Birthday my love ❤️
+    </p>
+
+  </div>
+
+  <div class="section" style="text-align:center;">
+
+    <h2>Our Song 🎶</h2>
+
+    <p>
+      beabadoobee - Glue Song
+    </p>
+
+    <a class="btn"
+       href="https://www.youtube.com/results?search_query=beabadoobee+glue+song"
+       target="_blank">
+       Play Song
+    </a>
+
+  </div>
+
+  <div class="section" style="text-align:center;">
+
+    <h2>One More Surprise</h2>
+
+    <button onclick="showMessage()">
+      Click Here 💌
+    </button>
+
+    <div id="surprise">
+
+      I may not be beside you today,
+      but you are always in my heart.
+      Thank you for loving me and staying with me.
+      I love you ❤️
+
+    </div>
+
+  </div>
+
+  <footer>
+    Made with love by Hans 💕
+  </footer>
+
+</div>
+
+<script>
+
+function showMessage(){
+  document.getElementById("surprise").style.display = "block";
+}
+
+</script>
+
+</body>
+</html>
